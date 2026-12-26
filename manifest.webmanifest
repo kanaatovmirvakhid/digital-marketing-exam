@@ -1,0 +1,13 @@
+{
+  "name": "ЦИФРА — экзамен по digital-маркетингу",
+  "short_name": "ЦИФРА",
+  "description": "20 билетов, кейсы, шпаргалки, карточки, тесты, формулы и mock-экзамен.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f3ec",
+  "theme_color": "#f6f3ec",
+  "lang": "ru",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
